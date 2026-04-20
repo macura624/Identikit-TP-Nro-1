@@ -1,0 +1,424 @@
+﻿
+
+@import url('https://fonts.googleapis.com/css2?family=Cabin:ital,wght@0,400..700;1,400..700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Cabin:ital,wght@0,400..700;1,400..700&family=Oswald:wght@200..700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Cabin:ital,wght@0,400..700;1,400..700&family=Maitree:wght@200;300;400;500;600;700&family=Oswald:wght@200..700&display=swap');
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* body: SELECTOR DE TIPO */
+
+body {
+    background-color: #0A192F;
+    color: white;
+    margin: 10px;
+    text-align: center;
+}
+
+
+
+
+/* menu: */
+
+
+#menu ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;   
+    background-color: #0A2A43;
+    text-align: right;
+    font-size: 20px;
+    font-family: "Oswald", sans-serif;
+}
+
+#menu li {
+    display: inline-block;
+}
+
+#menu li a {
+    display: block;
+    color: white;
+    text-align: center;
+    padding: 10px 30px;
+    text-decoration: none;
+}
+
+#menu li a:hover {
+    background-color: #161515;
+    color: #ffc400;
+}
+
+#menu {
+    margin-bottom: 20px;
+}
+
+
+
+
+h1 {
+    font-family: "Cabin", sans-serif;
+    font-weight: 30px;
+    font-size: 50px;
+    background-color: #3A6EA5;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+h2 {
+    font-family: "Oswald", sans-serif;
+    text-align: center;
+    color: white;
+    margin: 10px 250px;
+}
+    
+section {
+    background-color: #1F4068;
+    text-align: center;
+}
+
+
+
+.boton{
+    display: inline-block;
+    margin-top: 10px;
+    padding: 10px 22px;
+    background-color: #3A6EA5;
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+
+}
+
+.boton:hover{
+    background-color: #4F86C6;
+    color: white;
+}
+
+p {
+    font-size: 20px;
+    font-family: "Maitree", serif;
+    text-align: center;
+    color: white;
+}
+
+#links {
+    background-color: #1F4068;
+}
+
+
+h3 {
+    font-family: "Oswald", sans-serif;
+    font-size: 30px;
+    text-align: center;
+    color: white;
+}
+
+#cita {
+    font-size: 20px;
+    font-family: "Maitree", serif;
+    text-align: center;
+    color: white;
+}
+
+
+
+#h1_about {
+    background-color: #3A6EA5;
+    color: white;
+    text-align: center;
+    width: 78%;
+    margin: 15px auto 0 auto;
+    padding: 10px 0;
+    font-size: 42px;
+}
+
+
+#historia{
+    background-color: #1F4068;
+    width: 78%;
+    margin: 0 auto 40px auto;
+    padding: 10px ;
+    text-align: center;
+    box-sizing: border-box;
+}
+#parrafo_historia{
+    font-size: 22px;
+    width: 80%;
+    font-family: "Maitree", serif;
+    color: white;
+    margin: 20px 20px 20px 120px;
+    text-align: center;
+}
+#historia img{
+    width: 400px;
+    height: auto;
+    margin-top: 20px;
+}
+
+#intereses{
+    background-color: #1F4068;
+    width: 78%;
+    margin: -40px auto 40px auto;
+    padding: 10px 40px 30px 40px;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+
+.bloque{
+    width: 40%;
+    display: inline-block;
+    vertical-align: top;
+    text-align: center;
+}
+
+
+
+
+
+
+
+
+#tabla { 
+ font-family: "Maitree", serif; 
+ width: 65%;  
+ margin: auto;  
+ border-collapse: collapse;
+ text-align: center;
+ overflow: hidden;
+}
+
+#tabla td {padding: 15px;
+    border-bottom: 1px solid#ccc;
+    text-align: center;}
+
+#tabla th {    font-size: 20px;
+padding: 20px;
+border-bottom: 2px solid #3A6EA5;
+} 
+
+#tabla tr:hover{
+    background-color: #1F4068;
+}
+
+#tabla a {text-align: center;color: white; text-decoration: none;}
+
+
+
+
+#h1trivia{
+    font-size: 42px;
+    margin-top: 30px;
+ font-family: "Cabin", sans-serif;
+
+}
+
+#h2trivia{
+    font-size: 24px;
+    font-weight: normal;
+    margin-bottom: 30px;
+    font-family: "Oswald", sans-serif;
+}
+
+#imagen_trivia{
+    width: 320px;
+    height: auto;
+}
+
+
+#jugar {
+    padding: 15px 30px;
+    font-size: 20px;
+    border: none;
+    background-color: #ffd500;
+    color: #014185;
+    text-decoration: none;
+    border-radius: 15px;
+    font-weight: bold;
+    font-family: "Oswald", sans-serif;
+    margin-top: 30px;
+}
+
+#jugar:hover {
+    background-color: #caa905;
+}
+
+
+.h1preguntas{
+    font-size: 40px;
+    margin-top: 30px;
+}
+
+.opcion{
+    display: inline-block;
+    width: 200px;
+    margin: 20px;
+    color: white;
+    text-decoration: none;
+    font-size: 20px;
+}
+
+.opcion img{
+    width: 180px;
+    height: 180px;
+}
+
+.correcta{
+    color: lightgreen;
+    font-size: 34px;
+}
+
+.correcta_p{
+    width: 60%;
+    margin: auto;
+    font-size: 22px;
+    line-height: 1.5;
+}
+
+.incorrecta{
+    color: #ff6b6b;
+    font-size: 34px;
+}
+
+.incorrecta_p{
+    font-size: 22px;
+}
+
+
+
+
+.texto_playlist{
+    text-align: center;
+    margin-top: 130px;
+    font-size: 24px;
+}
+
+iframe{
+    margin-top: 20px;
+}
+
+.contenedor{
+    width: 90%;
+    margin: 20px auto;
+    background-color: #1F4068;
+    display: flex;
+}
+
+#main{
+    width: 78%;
+    background-color: #1F4068;
+    padding: 20px 25px 30px 25px;
+    box-sizing: border-box;
+    text-align: center;
+}
+
+#main h1{
+    font-family: "Cabin", sans-serif;
+    font-size: 42px;
+    background-color: #3A6EA5;
+    margin: 0 0 15px 0;
+    padding: 10px 0;
+}
+
+#main h2{
+    font-family: "Cabin", sans-serif;
+    font-size: 24px;
+    color: white;
+    margin: 10px 0 30px 0;
+}
+.aside{
+    width: 22%;
+    background-color: #112D4E;
+    padding: 25px 15px;
+    box-sizing: border-box;
+    text-align: center;
+}
+.aside ul{
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+.aside li{
+    list-style: none;
+    margin-bottom: 20px;
+}
+
+.aside li a{
+    display: block;
+    width: 85%;
+    margin: 0 auto;
+    padding: 12px 10px;
+    background-color: #1F4068;
+    color: white;
+    text-decoration: none;
+    font-size: 20px;
+    font-family: "Cabin", sans-serif;
+    border-radius: 8px;
+}
+
+.aside li a:hover{
+    background-color: #3A6EA5;
+    color: white;
+}
+
+#tv_bostera{
+    width: 560px;
+    height: 315px;
+    margin: 30px auto;
+    background-color: #112D4E;
+}
+
+.texto_playlist{
+    text-align: center;
+    margin-top: 130px;
+    font-size: 24px;
+}
+
+footer {
+    clear: both;
+    background-color: #0A192F;
+    color: #fff;
+    text-align: center;
+    font-family: "Maitree", serif;
+    height: 30px;
+
+    margin-top: 50px;
+}
+
+
+#img_apertura{
+    width: 400px;
+    height: auto;
+    margin: 20px 0 100px 800px;
+    display: block;
+    text-align: center;
+    
+}
+
+#img_cris{
+    width: 260px;
+    height: auto;
+    margin-top: 15px;
+}
+
+.descripcion_video{
+    width: 70%;
+    margin: 20px auto 0 auto;
+    font-size: 20px;
+    font-family: "Maitree", serif;
+    color: white;
+    line-height: 1.5;
+}
+
+#video{
+    width: 100%;
+    height: auto;
+}
+
